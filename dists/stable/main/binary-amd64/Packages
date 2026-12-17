@@ -1,0 +1,18 @@
+Package: l8db
+Architecture: amd64
+Version: 0.24.0
+Priority: optional
+Section: database
+Maintainer: Leon Achteresch
+Installed-Size: 156140
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/l/l8db/l8db_0.24.0_amd64.deb
+Size: 64594302
+MD5sum: 4ae9b2f2af8ae3b8d3cb67b1d32da2e6
+SHA1: 1f53db38885f735d69a8dff355fbf582e8ab5138
+SHA256: b9157d2826820c02518f569ec7101811c3dbed3844bd560246ac62de38e1151d
+SHA512: a8a0471df59ab6f2905d33a8f3518f2aaa77576aba9cbc551ed458b0e1b92a8e7fe50b5e3b11a8f298e8ba134c2e3dd9f2b9ae5e023e70e26f0c70de33381995
+Homepage: https://github.com/Leon-Achteresch/l8db
+Description: Native database client for PostgreSQL and other databases
+ l8db is a fast, native desktop client for PostgreSQL and other databases.
+
